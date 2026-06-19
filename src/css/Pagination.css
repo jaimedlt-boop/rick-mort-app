@@ -1,0 +1,11 @@
+.pagination {
+  margin: 20px;
+}
+
+.pagination button {
+  margin: 0 10px;
+  padding: 8px 15px;
+  background: #00ff80;
+  border: none;
+  cursor: pointer;
+}

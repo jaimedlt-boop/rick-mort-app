@@ -1,0 +1,10 @@
+body {
+  background: url('https://wallpapercave.com/wp/wp1822720.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  font-family: 'Roboto', sans-serif;
+}
+
+.App {
+  text-align: center;
+}

@@ -1,0 +1,49 @@
+/* Contenedor principal */
+.welcome-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* centra horizontal */
+  justify-content: center; /* centra vertical */
+  height: 100vh;
+  text-align: center;
+  background-color: #f5f5f5; /* fondo claro */
+  font-family: Arial, sans-serif;
+}
+
+/* Imagen del portal */
+.welcome-image {
+  width: 300px;       /* tamaño reducido */
+  height: auto;       /* mantiene proporción */
+  object-fit: contain;
+  image-rendering: auto;
+  margin-bottom: 20px; /* espacio debajo de la imagen */
+}
+
+/* Mensaje / título */
+.welcome-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* Botón */
+.welcome-button {
+  padding: 12px 28px;           /* tamaño cómodo */
+  font-size: 1.1rem;            /* texto más grande */
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #28a745;    /* verde llamativo */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2); /* sombra para resaltar */
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.welcome-button:hover {
+  background-color: #218838;    /* verde más oscuro al pasar el mouse */
+  transform: scale(1.05);       /* efecto de agrandado */
+}
+
+
